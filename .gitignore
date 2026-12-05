@@ -4,3 +4,5 @@ node_modules/
 data/*.tmp.json
 
 data/db.json
+
+data/db.json
