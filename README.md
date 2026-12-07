@@ -1,12 +1,12 @@
 # ShopLedger
 
-A Node.js point-of-sale (POS), inventory, Khata credit ledger, and GST billing application with a browser frontend, REST API endpoints, printable HTML invoices, and JSON-file persistence (`data/db.json`), built during the **OpenAI × GeeksforGeeks (GfG)** collaborative session (with a certificate from GeeksforGeeks).
+A Node.js point-of-sale (POS), inventory, Khata credit ledger, and GST billing application with a browser frontend, REST API endpoints, printable HTML invoices, and JSON-file persistence (`data/db.json`), built during the **GeeksforGeeks × OpenAI Build with Codex** event.
 
 ## Event Context
 
-- **Event:** OpenAI × GeeksforGeeks (GfG) collaborative session
-- **Credential:** Certificate from GeeksforGeeks
-- **Focus:** Practical backend and full-stack retail billing, inventory control, Khata credit tracking, GST calculation consistency, and test verification using OpenAI Codex.
+- **Event:** GeeksforGeeks × OpenAI — Build with Codex
+- **Credential:** Co-branded certificate from GeeksforGeeks and OpenAI upon project completion/submission, alongside participation in the GeeksforGeeks build contest
+- **Focus:** Hands-on backend and full-stack retail billing, inventory tracking, Khata credit ledger handling, GST calculation consistency, and verification tests using OpenAI Codex.
 
 ## Features
 
